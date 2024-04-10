@@ -1,11 +1,10 @@
 import pyautogui
 import time
 
-REGION = [614, 94, 870, 1305]
+REGION = None
 ALT_TAB_SECONDS = 3
 # if you are not starting on the first page or not ending on the last, the number of pages you need is (END - START) + 1
-PAGES = (241 - 2) + 1
-# PAGES = 1
+PAGES = 1
 PAGING_WAIT_SECONDS = 0
 
 def main():
